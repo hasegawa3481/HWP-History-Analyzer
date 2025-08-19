@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>HWP 변경기록 분석기</title></head>
+<body>
+    <h2>한글 파일 변경 기록 추출기</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="file" accept=".hwp"/>
+        <button type="submit">업로드 및 분석</button>
+    </form>
+    {% if analysis %}
+        <h3>분석 결과</h3>
+        {{ analysis|safe }}
+    {% endif %}
+</body>
+</html>
